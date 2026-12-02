@@ -1,6 +1,6 @@
-<img align="right" width="260" src="portrait.svg" alt="Dot portrait of Matin Fallahi">
-
 # Hi, I'm Matin Fallahi
+
+<img align="right" width="260" src="portrait.svg" alt="Dot portrait of Matin Fallahi">
 
 I'm a PhD researcher at the **Karlsruhe Institute of Technology (KIT)**, in the KASTEL Security Research Labs, and I'm curious about one question above all: how far can machine learning and AI take us on problems that are genuinely hard?
 
